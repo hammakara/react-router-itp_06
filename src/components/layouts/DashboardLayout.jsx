@@ -1,4 +1,4 @@
-import { NavLink } from 'react-router-dom'
+import { NavLink, Outlet } from 'react-router-dom'
 
 const menuItem = [
   {
@@ -171,7 +171,6 @@ export default function DashboardLayout() {
           </div>
         </div>
       </aside>
-
       {/* main */}
       <div className='flex min-w-0 flex-1 flex-col'>
         {/* topbar */}
@@ -204,11 +203,10 @@ export default function DashboardLayout() {
             </div>
           </div>
         </header>
-
         {/* content */}
         <main className='flex-1 space-y-6 p-6 lg:p-10'>
           {/* hero */}
-
+          <Outlet />
         </main>
       </div>
     </div>
